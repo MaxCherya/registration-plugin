@@ -1,0 +1,13 @@
+name: registration-plugin
+version: 1.0
+main: com.auth.registrationplugin.RegistrationPlugin
+api-version: '1.20'
+description: Simple auth/registration plugin
+commands:
+  register:
+    description: Test command
+    usage: /<command>
+    permission: registration.use
+permissions:
+  registration.use:
+    default: true
